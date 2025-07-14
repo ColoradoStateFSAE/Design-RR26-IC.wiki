@@ -1,5 +1,6 @@
 ## Chance Jorking it
-chance really likes to jork it!
+<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/c916158e-dbfb-466f-aadb-dcdc5790c958" />
+
 ## bruh moment
 
 ## Your mom
