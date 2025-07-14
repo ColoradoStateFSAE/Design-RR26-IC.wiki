@@ -1,5 +1,5 @@
 ## Chance Jorking it
-<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/c916158e-dbfb-466f-aadb-dcdc5790c958" />
+<img width="716" height="304" alt="image" src="https://github.com/user-attachments/assets/835862b8-585f-4e4d-89ae-4c00e9a2b9b6" />
 
 ## bruh moment
 
